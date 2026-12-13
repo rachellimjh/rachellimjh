@@ -7,5 +7,5 @@
 <p align="center">
   <img src="https://github.com/rachellimjh/rachellimjh/blob/main/this-is-fine.gif?raw=true"
        alt="Everything is fine. I have absolutely no idea what's going on."
-       width="100%">
+       width="50%">
 </p>
